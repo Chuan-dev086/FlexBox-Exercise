@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Product Cards</title>
+        <style> 
+        * {
+            padding: 0px;
+            margin: 0px;
+            background-color: #f0f0f0;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .container h1 {
+            padding: 20px;
+        }
+        .container > p {
+            color: #808080;
+        } 
+         .main {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between; 
+        }
+          .aside {
+            display: flex;
+            flex-direction: column;
+            margin-right: 20px;
+            width: 175px;
+            height: 60vh;
+            padding: 20px;
+            border-radius: 10px 10px 10px 10px;
+            background-color: white;
+        } 
+        .aside h2 {
+            background-color: white;
+        }
+        .aside h3 {
+            margin-top: 20px;
+            color: #404040;
+            background-color: white;
+        }
+        .aside ul {
+            margin-top: 10px;
+            list-style-type: none;
+            background-color: white;
+        }
+        .aside ul li {
+            padding-top: 5px;
+            background-color: white; 
+
+        }
+        .main-content {
+            width: 60vw;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly; 
+            display: grid; 
+            grid-template-columns: repeat(3,1fr);  
+        } 
+        .card {
+            height: 450px;
+            width: 300px; 
+            margin-top: 20px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+        }
+
+        .card-content{
+            padding: 20px;
+            width: 300px
+        }
+
+        .card-price{
+            padding-top: 10px;
+            padding-bottom: 10px;
+            color: #dd0000;
+        }
+        .card p {
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .card-content button{
+            margin-top: 10px;
+            margin: auto;
+            text-align: center;
+            width: 80%;
+            padding: 10px;
+            border:#3FAAE2;
+            background-color: #3FAAE2;
+            border-radius: 10px;
+            color: white;
+            font-size: 1.2em;
+        }
+         .card:hover {
+            -ms-transform: scale(1.05); 
+            -webkit-transform: scale(1.05); 
+            transform: scale(1.05);
+        }
+        </style>
+    </head>
+<body>
+      <div class="container">
+            <h1>Our Products</h1>
+            <p>Explore our wide range of high quality products designed to make your life better.</p>
+            <div class="main">
+                <div class="aside">
+                    <h2>Filter Products</h2>
+                    <br />
+                    <hr />
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><input type="checkbox" value="All Products" checked /> All Products</li>
+                        <li><input type="checkbox" value="" /> Electronics</li>
+                        <li><input type="checkbox" value="" /> Clothing</li>
+                        <li><input type="checkbox" value="" /> Home & Kitchen</li>
+                        <li><input type="checkbox" value="" /> Sport & Outdoors</li>
+                    </ul> 
+                    <h3>Price Range</h3>
+                    <ul>
+                        <li><input type="checkbox" value="" />Under $25</li>
+                        <li><input type="checkbox" value="" />$25-$50</li>
+                        <li><input type="checkbox" value="" /> $50-$100</li>
+                        <li><input type="checkbox" value="" /> $100-$200</li>
+                        <li><input type="checkbox" value="" /> $200 & Above</li>
+                    </ul>
+                </div>
+                <div class="main-content">
+                    <div class="card">
+                        <img src="https://placehold.co/300x200" alt="Wireless Headphones" />
+                        <div class="card-content">
+                            <h2>Wireless Headphones</h2>
+                            <h2 class="card-price">$129.99</h2>
+                            <p>Premium wireless headphone with 
+                                noise cancellation and 30-hours battery life.</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/300x200" alt="Smart Watch" />
+                        <div class="card-content">
+                            <h2>Smart Watch</h2>
+                            <h2 class="card-price">$199.99</h2>
+                            <p>Track you fitness,receive notifications,
+                                and more with this feature-packed smart-watch.</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://placehold.co/300x200" alt="Bluetooth Speaker" />
+                        <div class="card-content">
+                            <h2>Bluetooth Speaker</h2>
+                            <h2 class="card-price">$79.99</h2>
+                            <p>Portable Bluetooth speaker with 
+                                amazing sound quality and 12-hours battery life.</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    </div> 
+                    <div class="card">
+                        <img src="https://placehold.co/300x200" alt="Running Shoes" />
+                        <div class="card-content">
+                            <h2>Running Shoes</h2>
+                            <h2 class="card-price">$89.99</h2>
+                            <p>Lightweight and comfortable 
+                                running shoes for your daily workout routine.</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    </div> 
+                    <div class="card">
+                        <img src="https://placehold.co/300x200" alt="Coffee Maker" />
+                        <div class="card-content">
+                            <h2>Coffee Maker</h2>
+                            <h2 class="card-price">$59.99</h2>
+                            <p>Automatic coffe maker that 
+                                brews delicious coffee with the press of button.</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    </div> 
+                    <div class="card">
+                        <img src="https://placehold.co/300x200" alt="Backpack" />
+                        <div class="card-content">
+                            <h2>Backpack</h2>
+                            <h2 class="card-price">$49.99</h2>
+                            <p>Durable backpack with multiple
+                                 compartments, perfect for school or travel.</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</body>
+</html>
